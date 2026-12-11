@@ -1,0 +1,19 @@
+
+/* Set up colour palette and fonts using variables */
+
+:root {
+  --primary: #b8b8b8;
+  --secondary: #878787;
+  --tertiary: #8f8f8f;
+  --page: #4a4a4a;
+  --onprimary: #000000;
+  --onsecondary: #0a0a0a;
+  --onpage: #ffffff;
+  --detail: #a6a6a6;
+  --detail2: #858585;
+
+  --body-font: lighter 1.1rem 'Chewy', cursive;
+  --header-font: lighter 3rem 'Chewy', cursive;
+  --title-font: lighter 2rem 'Chewy', cursive;
+  --quote-font: lighter 1.5rem 'Chewy', cursive;
+}
